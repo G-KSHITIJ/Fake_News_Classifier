@@ -24,4 +24,4 @@ Classifies new articles as Fake or Factual using TF-IDF + Logistic Regression.
 - fake_news_dat.csv: dataset
 - model_LR.pkl, vectorizer.pkl: saved model and vectorizer
 
-## This is the first project of ML + NLP - Vey basic ones does not includes the main steps of the NLP. Working on the next one that focuses mainly on NLP steps.
+## This is the first project of ML + NLP - Very basic ones does not includes the main steps of the NLP. Working on the next one that focuses mainly on NLP steps.
