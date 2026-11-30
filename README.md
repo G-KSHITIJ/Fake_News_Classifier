@@ -40,6 +40,3 @@ The trained pipeline (TF-IDF + SVM) is saved as `svm_pipeline.pkl`.
 - News_Classifier.ipynb: main Notebook
 - fake_news_data.csv: dataset
 - model_svm.pkl, model_LR.pkl, vectorizer.pkl: saved model and vectorizer
-
-## Note
-This is the first project of ML + NLP - Very basic ones does not includes the main steps of the NLP. Working on the next one that focuses mainly on NLP steps.
